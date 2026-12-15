@@ -12,6 +12,10 @@ body {
   height: 100%;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   color: var(--foreground);
   background: var(--background);
@@ -29,5 +33,49 @@ body {
 @layer components {
   .container-page {
     @apply mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8;
+  }
+
+  .container-marketing {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Landing: hero / CTA auras (layered gradients, no inline styles) */
+  .hero-aura {
+    background:
+      radial-gradient(ellipse 95% 70% at 50% 15%, rgba(0, 107, 67, 0.98) 0%, rgba(0, 122, 77, 0.92) 38%, rgba(5, 150, 105, 0.44) 64%, rgba(255, 255, 255, 0) 88%),
+      radial-gradient(circle at 20% 10%, rgba(0, 107, 67, 0.88) 0%, rgba(0, 122, 77, 0) 55%),
+      radial-gradient(circle at 82% 14%, rgba(0, 122, 77, 0.82) 0%, rgba(110, 231, 183, 0) 50%),
+      #ffffff;
+  }
+
+  .cta-aura {
+    background: radial-gradient(ellipse 90% 90% at 50% 25%, rgba(0, 107, 67, 0.98) 0%, rgba(0, 122, 77, 0.94) 55%, rgba(5, 150, 105, 0.98) 100%);
+  }
+
+  .hero-photo-mask {
+    -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 35%, rgba(0, 0, 0, 0) 82%);
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9) 35%, rgba(0, 0, 0, 0) 82%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .motion-safe-animate-none {
+    animation: none !important;
+    transition: none !important;
   }
 }
