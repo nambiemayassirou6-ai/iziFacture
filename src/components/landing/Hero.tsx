@@ -6,18 +6,18 @@ import { IconCheckCircle } from "./icons";
 const floating = [
   { label: "TVA 18%", className: "left-[4%] top-[18%] hidden md:flex animate-float" },
   { label: "FCFA", className: "right-[5%] top-[22%] hidden md:flex animate-float-slow" },
-  { label: "Pay?e", className: "right-[8%] bottom-[18%] hidden lg:flex animate-float" },
+  { label: "Payée", className: "right-[8%] bottom-[18%] hidden lg:flex animate-float" },
 ];
 
 const stats = [
   { label: "Chiffre d'affaires", value: "1 250 000 F", tone: "text-ink-900" },
-  { label: "Encaiss?", value: "890 000 F", tone: "text-emerald-700" },
+  { label: "Encaissé", value: "890 000 F", tone: "text-emerald-700" },
   { label: "En attente", value: "360 000 F", tone: "text-amber-600" },
 ];
 
 const rows = [
-  { num: "FAC-2026-012", client: "Teranga Studio", amount: "295 000 F", status: "Pay?e", cls: "bg-emerald-50 text-emerald-700 ring-emerald-200" },
-  { num: "FAC-2026-011", client: "Wouri Conseil", amount: "150 000 F", status: "Envoy?e", cls: "bg-amber-50 text-amber-700 ring-amber-200" },
+  { num: "FAC-2026-012", client: "Teranga Studio", amount: "295 000 F", status: "Payée", cls: "bg-emerald-50 text-emerald-700 ring-emerald-200" },
+  { num: "FAC-2026-011", client: "Wouri Conseil", amount: "150 000 F", status: "Envoyée", cls: "bg-amber-50 text-amber-700 ring-amber-200" },
   { num: "FAC-2026-010", client: "Kora Design", amount: "480 000 F", status: "En retard", cls: "bg-rose-50 text-rose-700 ring-rose-200" },
 ];
 
@@ -46,7 +46,7 @@ export function Hero() {
       <Container className="relative flex flex-col items-center text-center">
         <Reveal className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/15 px-4 py-1.5 text-white shadow-soft backdrop-blur-sm">
           <span className="h-2 w-2 rounded-full bg-leaf-200 animate-pulse-soft" aria-hidden="true" />
-          <span className="font-body text-xs font-semibold tracking-wide sm:text-sm">Facturation FCFA ? TVA calcul?e automatiquement</span>
+          <span className="font-body text-xs font-semibold tracking-wide sm:text-sm">Facturation FCFA • TVA calculée automatiquement</span>
         </Reveal>
 
         <Reveal delay={1} className="mt-6 max-w-4xl sm:mt-8">
@@ -54,7 +54,7 @@ export function Hero() {
           <h1 className="mt-3 font-display text-[2rem] font-extrabold leading-[1.08] tracking-[-0.03em] text-white text-balance sm:text-5xl lg:text-[4.1rem] lg:leading-[1.05]">
             La facturation simple,{" "}
             <span className="relative inline-block text-leaf-100">
-              pens?e pour l&apos;Afrique.
+              pensée pour l&apos;Afrique.
               <span aria-hidden="true" className="absolute -bottom-1 left-0 h-2 w-full rounded-full bg-leaf-300/30 sm:-bottom-0.5 sm:h-3" />
             </span>
           </h1>
@@ -62,7 +62,7 @@ export function Hero() {
 
         <Reveal delay={2} className="mt-5 max-w-2xl sm:mt-6">
           <p className="font-body text-base leading-relaxed text-white/90 text-pretty sm:text-lg sm:leading-8">
-            Cr?ez des factures professionnelles en FCFA, calculez la TVA automatiquement et suivez chaque paiement client en temps r?el ? sans tableur, sans stress.
+            Créez des factures professionnelles en FCFA, calculez la TVA automatiquement et suivez chaque paiement client en temps réel — sans tableur, sans stress.
           </p>
         </Reveal>
 
@@ -84,7 +84,7 @@ export function Hero() {
                 <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                   <div>
                     <p className="font-display text-lg font-extrabold tracking-tight text-ink-950 sm:text-xl">Tableau de bord</p>
-                    <p className="mt-1 font-body text-sm text-ink-500">Vue d&apos;ensemble de votre activit?</p>
+                    <p className="mt-1 font-body text-sm text-ink-500">Vue d&apos;ensemble de votre activité</p>
                   </div>
                   <div className="inline-flex w-fit items-center gap-2 rounded-full bg-leaf-600 px-4 py-2 font-body text-sm font-semibold text-white shadow-glow">
                     <span className="text-base leading-none">+</span>
@@ -97,14 +97,14 @@ export function Hero() {
                     <div key={s.label} className="rounded-2xl border border-ink-100 bg-white p-4 shadow-card">
                       <p className="font-body text-xs font-medium text-ink-500">{s.label}</p>
                       <p className={`mt-2 font-display text-xl font-extrabold tracking-tight ${s.tone} sm:text-2xl`}>{s.value}</p>
-                      <p className="mt-2 font-body text-[11px] text-ink-400">Mise ? jour en temps r?el</p>
+                      <p className="mt-2 font-body text-[11px] text-ink-400">Mise à jour en temps réel</p>
                     </div>
                   ))}
                 </div>
 
                 <div className="mt-5 overflow-hidden rounded-2xl border border-ink-100 bg-white shadow-card">
                   <div className="flex items-center justify-between border-b border-ink-100 px-4 py-3 sm:px-5">
-                    <p className="font-body text-sm font-semibold text-ink-900">Factures r?centes</p>
+                    <p className="font-body text-sm font-semibold text-ink-900">Factures récentes</p>
                     <p className="font-body text-xs font-medium text-leaf-700">Voir tout</p>
                   </div>
                   <div className="divide-y divide-ink-100">
@@ -127,22 +127,22 @@ export function Hero() {
               </div>
             </div>
           </div>
-          <p className="mt-3 font-body text-xs text-white/75">Aper?u de l?interface iziFacture</p>
+          <p className="mt-3 font-body text-xs text-white/75">Aperçu de l&apos;interface iziFacture</p>
         </Reveal>
 
         <Reveal delay={4} className="mt-10 flex flex-col items-center gap-4 sm:mt-12">
           <p className="font-body text-sm text-ink-600">
-            Adopt? par des entrepreneurs, agences et PME ? travers l&apos;Afrique
+            Adopté par des entrepreneurs, agences et PME à travers l&apos;Afrique
           </p>
           <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 font-display text-sm font-bold text-ink-400 sm:gap-x-10 sm:text-base">
             <span>TerangaTech</span>
-            <span className="text-leaf-300" aria-hidden="true">?</span>
+            <span className="text-leaf-300" aria-hidden="true">•</span>
             <span>LaguneStudio</span>
-            <span className="text-leaf-300" aria-hidden="true">?</span>
+            <span className="text-leaf-300" aria-hidden="true">•</span>
             <span>WouriConseil</span>
-            <span className="text-leaf-300" aria-hidden="true">?</span>
+            <span className="text-leaf-300" aria-hidden="true">•</span>
             <span>SahelLogistik</span>
-            <span className="hidden text-leaf-300 sm:inline" aria-hidden="true">?</span>
+            <span className="hidden text-leaf-300 sm:inline" aria-hidden="true">•</span>
             <span className="hidden sm:inline">KoraDesign</span>
           </div>
         </Reveal>

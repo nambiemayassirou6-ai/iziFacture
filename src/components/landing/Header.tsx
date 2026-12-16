@@ -7,10 +7,10 @@ import { ButtonLink } from "./Button";
 import { Container } from "./Container";
 
 const navLinks = [
-  { href: "#problemes", label: "Probl?mes" },
-  { href: "#fonctionnalites", label: "Fonctionnalit?s" },
-  { href: "#comment-ca-marche", label: "Comment ?a marche" },
-  { href: "#temoignages", label: "T?moignages" },
+  { href: "#problemes", label: "Problèmes" },
+  { href: "#fonctionnalites", label: "Fonctionnalités" },
+  { href: "#comment-ca-marche", label: "Comment ça marche" },
+  { href: "#temoignages", label: "Témoignages" },
   { href: "#tarifs", label: "Tarifs" },
 ];
 
@@ -86,7 +86,7 @@ export function Header({
               Se connecter
             </a>
             <ButtonLink href="/signup" variant="primary" size="md" className="hidden sm:inline-flex">
-              Cr?er un compte
+              Créer un compte
             </ButtonLink>
           </div>
 
@@ -133,7 +133,7 @@ export function Header({
                   Se connecter
                 </a>
                 <ButtonLink href="/signup" variant="primary" size="md" className="w-full">
-                  Cr?er un compte gratuitement
+                  Créer un compte gratuitement
                 </ButtonLink>
               </div>
             </div>
